@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "epg": [
   {
    "name": "范明明 EPG（央视/卫视全）",
@@ -19,9 +19,9 @@
    "ipv6": false,
    "merge": true,
    "reachable": true,
-   "channels": 336,
-   "alive": 306,
-   "checked": "2026-11-23"
+   "channels": 340,
+   "alive": 316,
+   "checked": "2026-11-30"
   },
   {
    "key": "guovin",
@@ -31,8 +31,8 @@
    "merge": true,
    "reachable": true,
    "channels": 1619,
-   "alive": 582,
-   "checked": "2026-11-23"
+   "alive": 568,
+   "checked": "2026-11-30"
   },
   {
    "key": "suxuang-v4",
@@ -41,9 +41,9 @@
    "ipv6": false,
    "merge": true,
    "reachable": true,
-   "channels": 1225,
-   "alive": 340,
-   "checked": "2026-11-23"
+   "channels": 1226,
+   "alive": 343,
+   "checked": "2026-11-30"
   },
   {
    "key": "aptv",
@@ -53,8 +53,8 @@
    "merge": true,
    "reachable": true,
    "channels": 120,
-   "alive": 45,
-   "checked": "2026-11-23"
+   "alive": 44,
+   "checked": "2026-11-30"
   },
   {
    "key": "chinaiptv",
@@ -63,9 +63,9 @@
    "ipv6": false,
    "merge": true,
    "reachable": true,
-   "channels": 49,
-   "alive": 27,
-   "checked": "2026-11-23"
+   "channels": 51,
+   "alive": 28,
+   "checked": "2026-11-30"
   },
   {
    "key": "iptvorg-zho",
@@ -74,9 +74,9 @@
    "ipv6": false,
    "merge": true,
    "reachable": true,
-   "channels": 228,
-   "alive": 105,
-   "checked": "2026-11-23"
+   "channels": 231,
+   "alive": 102,
+   "checked": "2026-11-30"
   },
   {
    "key": "iptvorg-tw",
@@ -86,8 +86,8 @@
    "merge": true,
    "reachable": true,
    "channels": 34,
-   "alive": 17,
-   "checked": "2026-11-23"
+   "alive": 12,
+   "checked": "2026-11-30"
   },
   {
    "key": "iptvorg-hk",
@@ -97,8 +97,8 @@
    "merge": true,
    "reachable": true,
    "channels": 18,
-   "alive": 3,
-   "checked": "2026-11-23"
+   "alive": 2,
+   "checked": "2026-11-30"
   },
   {
    "key": "fmml-v6",
@@ -110,7 +110,7 @@
    "reachable": true,
    "channels": 82,
    "alive": 14,
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "key": "suxuang-v6",
@@ -121,7 +121,7 @@
    "reachable": true,
    "channels": 862,
    "alive": 63,
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "key": "freetv",
@@ -130,9 +130,9 @@
    "ipv6": false,
    "merge": false,
    "reachable": true,
-   "channels": 2197,
-   "alive": 1348,
-   "checked": "2026-11-23"
+   "channels": 2184,
+   "alive": 1344,
+   "checked": "2026-11-30"
   },
   {
    "key": "fujian-mobile",
@@ -143,7 +143,7 @@
    "domestic_only": true,
    "reachable": true,
    "channels": 127,
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "key": "fujian-mobile-txt",
@@ -154,7 +154,7 @@
    "domestic_only": true,
    "reachable": true,
    "channels": 238,
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "key": "fmml-itv",
@@ -164,18 +164,18 @@
    "merge": false,
    "reachable": true,
    "channels": 189,
-   "checked": "2026-11-23",
+   "checked": "2026-11-30",
    "alive": 0
   }
  ],
- "merged_count": 794,
+ "merged_count": 783,
  "merged_by_cat": {
-  "央视": 65,
-  "卫视": 80,
-  "港澳台": 96,
-  "影视": 161,
-  "体育": 7,
-  "春晚": 39,
-  "地方/其他": 346
+  "央视": 64,
+  "卫视": 82,
+  "港澳台": 92,
+  "影视": 160,
+  "体育": 5,
+  "春晚": 38,
+  "地方/其他": 342
  }
 }
